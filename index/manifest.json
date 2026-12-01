@@ -483,7 +483,7 @@
       "id": "l1-1-1-5-policy-cashflow-four-leakage-valves",
       "slot_id": "L1-POL-02.02",
       "parent_slot_id": "L1-POL-02",
-      "title": "1.1.5 政策穿透三层资金硬度与资本转校招四漏损阀（`L1-POL-02.02` · 提纲占位卡）",
+      "title": "1.1.5 政策穿透三层资金硬度与资本转校招四漏损阀（`L1-POL-02.02`）",
       "path": "research/l1-drivers/1.1-十五五顶层主轴与实体制造脊梁/1.1.5-政策穿透三层资金硬度与资本转校招四漏损阀.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -507,7 +507,7 @@
         "l1-1-1-1-outline-manufacturing-spine"
       ],
       "stale_action": "方法与机制框架常青，发生重大制度改版、口径修订或推翻条件触发时经 PR 复核更新并同步检查关联卡片。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-2-1-six-networks-synergy-yardstick",
