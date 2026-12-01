@@ -453,7 +453,7 @@
       "id": "l1-1-1-4-emerging-future-sci-finance",
       "slot_id": "L1-POL-02.01",
       "parent_slot_id": "L1-POL-02",
-      "title": "1.1.4 八大新兴六大未来产业梯队与科技板投硬（`L1-POL-02.01` · 提纲占位卡）",
+      "title": "1.1.4 八大新兴六大未来产业梯队与科技板投硬（`L1-POL-02.01`）",
       "path": "research/l1-drivers/1.1-十五五顶层主轴与实体制造脊梁/1.1.4-八大新兴六大未来产业梯队与科技板投硬.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -477,7 +477,7 @@
         "l1-1-1-1-outline-manufacturing-spine"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-1-5-policy-cashflow-four-leakage-valves",
