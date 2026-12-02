@@ -513,7 +513,7 @@
       "id": "l1-1-2-1-six-networks-synergy-yardstick",
       "slot_id": "L1-POL-03.01",
       "parent_slot_id": "L1-POL-03",
-      "title": "1.2.1 六张网三融五大协同路径与防土木过剩标尺（`L1-POL-03.01` · 提纲占位卡）",
+      "title": "1.2.1 六张网三融五大协同路径与防土木过剩标尺（`L1-POL-03.01`）",
       "path": "research/l1-drivers/1.2-六张网多网协同与内外循环延伸链/1.2.1-六张网三融五大协同路径与防土木过剩标尺.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -537,7 +537,7 @@
         "l1-1-1-1-outline-manufacturing-spine"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-2-2-power-grid-compute-synergy",
