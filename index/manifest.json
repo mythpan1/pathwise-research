@@ -573,7 +573,7 @@
       "id": "l1-1-2-3-water-network-underground-pipes",
       "slot_id": "L1-POL-04.01",
       "parent_slot_id": "L1-POL-04",
-      "title": "1.2.3 国家水网超6万亿与77万公里地下管网更新（`L1-POL-04.01` · 提纲占位卡）",
+      "title": "1.2.3 国家水网超6万亿与77万公里地下管网更新（`L1-POL-04.01`）",
       "path": "research/l1-drivers/1.2-六张网多网协同与内外循环延伸链/1.2.3-国家水网超6万亿与77万公里地下管网更新.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -597,7 +597,7 @@
         "l1-1-2-1-six-networks-synergy-yardstick"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-2-4-5ga-6g-satcom-rail-water-logistics",
