@@ -603,7 +603,7 @@
       "id": "l1-1-2-4-5ga-6g-satcom-rail-water-logistics",
       "slot_id": "L1-POL-04.02",
       "parent_slot_id": "L1-POL-04",
-      "title": "1.2.4 5GA与6G星地通信网及国内铁水多式联运（`L1-POL-04.02` · 提纲占位卡）",
+      "title": "1.2.4 5GA与6G星地通信网及国内铁水多式联运（`L1-POL-04.02`）",
       "path": "research/l1-drivers/1.2-六张网多网协同与内外循环延伸链/1.2.4-5GA与6G星地通信网及国内铁水多式联运.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -627,7 +627,7 @@
         "l1-1-2-1-six-networks-synergy-yardstick"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-2-5-carbon-dual-control-mining-civil-mil",
