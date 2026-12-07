@@ -693,7 +693,7 @@
       "id": "l1-1-3-1-five-dim-criteria-anti-involution",
       "slot_id": "L1-IND-01.01",
       "parent_slot_id": "L1-IND-01",
-      "title": "1.3.1 7至10年制造刚需五维判据与防内卷拥挤四修正（`L1-IND-01.01` · 提纲占位卡）",
+      "title": "1.3.1 7至10年制造刚需五维判据与防内卷拥挤四修正（`L1-IND-01.01`）",
       "path": "research/l1-drivers/1.3-产业变迁规律与三层嵌入底层制造/1.3.1-7至10年制造刚需五维判据与防内卷拥挤四修正.md",
       "layer": "L1",
       "batch": "Batch 2",
@@ -717,7 +717,7 @@
         "l1-1-1-4-emerging-future-sci-finance"
       ],
       "stale_action": "方法与机制框架常青，发生重大制度改版、口径修订或推翻条件触发时经 PR 复核更新并同步检查关联卡片。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-3-2-layer1-hard-manufacturing-core",
