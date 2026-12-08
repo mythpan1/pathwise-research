@@ -723,7 +723,7 @@
       "id": "l1-1-3-2-layer1-hard-manufacturing-core",
       "slot_id": "L1-IND-01.02",
       "parent_slot_id": "L1-IND-01",
-      "title": "1.3.2 第一层硬嵌硬物理制造工艺与核心部件本体（`L1-IND-01.02` · 提纲占位卡）",
+      "title": "1.3.2 第一层硬嵌硬物理制造工艺与核心部件本体（`L1-IND-01.02`）",
       "path": "research/l1-drivers/1.3-产业变迁规律与三层嵌入底层制造/1.3.2-第一层硬嵌硬物理制造工艺与核心部件本体.md",
       "layer": "L1",
       "batch": "Batch 2",
@@ -747,7 +747,7 @@
         "l1-1-1-3-foundation-six-breakthroughs"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-3-3-layer2-industrial-sw-hil-signoff",
