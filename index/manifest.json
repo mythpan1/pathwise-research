@@ -783,7 +783,7 @@
       "id": "l1-1-3-4-layer3-service-embed-narrow-pool",
       "slot_id": "L1-IND-03.01",
       "parent_slot_id": "L1-IND-03",
-      "title": "1.3.4 第三层服嵌造专业基建与精兵窄池容量预警（`L1-IND-03.01` · 提纲占位卡）",
+      "title": "1.3.4 第三层服嵌造专业基建与精兵窄池容量预警（`L1-IND-03.01`）",
       "path": "research/l1-drivers/1.3-产业变迁规律与三层嵌入底层制造/1.3.4-第三层服嵌造专业基建与精兵窄池容量预警.md",
       "layer": "L1",
       "batch": "Batch 2",
@@ -808,7 +808,7 @@
         "l1-1-2-6-intermediate-goods-bonded-repair-global"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-3-5-biopharma-drg-agri-three-tracks",
