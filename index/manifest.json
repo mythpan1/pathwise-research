@@ -904,7 +904,7 @@
       "id": "l1-1-4-2-grad-1221w-vocational-phd-shift",
       "slot_id": "L1-DEM-02.01",
       "parent_slot_id": "L1-DEM-02",
-      "title": "1.4.2 1221点75万高校毕业总量648万本硕博职本与博士转型（`L1-DEM-02.01` · 提纲占位卡）",
+      "title": "1.4.2 1221点75万高校毕业总量648万本硕博职本与博士转型（`L1-DEM-02.01`）",
       "path": "research/l1-drivers/1.4-人口结构全队列与退休空间存量接续/1.4.2-1221点75万高校毕业总量648万本硕博职本与博士转型.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -929,7 +929,7 @@
         "l1-1-4-1-birth-three-tiers-teacher-split"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-4-3-aging-surge-medtech-ltci-boundary",
