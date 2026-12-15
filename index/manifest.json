@@ -935,7 +935,7 @@
       "id": "l1-1-4-3-aging-surge-medtech-ltci-boundary",
       "slot_id": "L1-DEM-03.01",
       "parent_slot_id": "L1-DEM-03",
-      "title": "1.4.3 老龄化三年跨升医械刚需与长期护理险支付边界（`L1-DEM-03.01` · 提纲占位卡）",
+      "title": "1.4.3 老龄化三年跨升医械刚需与长期护理险支付边界（`L1-DEM-03.01`）",
       "path": "research/l1-drivers/1.4-人口结构全队列与退休空间存量接续/1.4.3-老龄化三年跨升医械刚需与长期护理险支付边界.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -958,7 +958,7 @@
       ],
       "upstream_ids": [],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-4-4-delayed-retirement-shift-polarization",
