@@ -964,7 +964,7 @@
       "id": "l1-1-4-4-delayed-retirement-shift-polarization",
       "slot_id": "L1-DEM-03.02",
       "parent_slot_id": "L1-DEM-03",
-      "title": "1.4.4 13号延退新制退龄平移现场分流与案头控编极化（`L1-DEM-03.02` · 提纲占位卡）",
+      "title": "1.4.4 13号延退新制退龄平移现场分流与案头控编极化（`L1-DEM-03.02`）",
       "path": "research/l1-drivers/1.4-人口结构全队列与退休空间存量接续/1.4.4-13号延退新制退龄平移现场分流与案头控编极化.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -987,7 +987,7 @@
       ],
       "upstream_ids": [],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-4-5-jiangsu-pop-resilience-dual-factors",
