@@ -1021,7 +1021,7 @@
       "id": "l1-1-5-1-double-first-class-urgent-layout",
       "slot_id": "L1-POL-06.01",
       "parent_slot_id": "L1-POL-06",
-      "title": "1.5.1 双一流扩容新型研究型大学与急需理工硕博倾斜（`L1-POL-06.01` · 提纲占位卡）",
+      "title": "1.5.1 双一流扩容新型研究型大学与急需理工硕博倾斜（`L1-POL-06.01`）",
       "path": "research/l1-drivers/1.5-高校学科超常规布局与专业增撤校准/1.5.1-双一流扩容新型研究型大学与急需理工硕博倾斜.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -1049,7 +1049,7 @@
       ],
       "upstream_ids": [],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-5-2-major-4yr-lag-nominal-expansion-trap",
