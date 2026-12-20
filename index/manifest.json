@@ -1055,7 +1055,7 @@
       "id": "l1-1-5-2-major-4yr-lag-nominal-expansion-trap",
       "slot_id": "L1-POL-06.02",
       "parent_slot_id": "L1-POL-06",
-      "title": "1.5.2 专业备案四年时滞与挂名凑数扩招产线排雷（`L1-POL-06.02` · 提纲占位卡）",
+      "title": "1.5.2 专业备案四年时滞与挂名凑数扩招产线排雷（`L1-POL-06.02`）",
       "path": "research/l1-drivers/1.5-高校学科超常规布局与专业增撤校准/1.5.2-专业备案四年时滞与挂名凑数扩招产线排雷.md",
       "layer": "L1",
       "batch": "Batch 1",
@@ -1085,7 +1085,7 @@
         "l1-1-5-1-double-first-class-urgent-layout"
       ],
       "stale_action": "当《十五五》政策细则、六张网预算、国家或江苏统计公报及高校专业增撤目录更新时复核，并沿 upstream_ids 触发受波及下游卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l1-1-5-3-major-revocation-2032-private-college-risk",
