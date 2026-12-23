@@ -219,12 +219,99 @@ ABS_PATH_PATTERNS: List[Tuple[str, re.Pattern[str]]] = [
 ]
 
 EMAIL_RE = re.compile(r"(?<![A-Za-z0-9._%+-])([A-Za-z0-9._%+-]+@([A-Za-z0-9.-]+\.[A-Za-z]{2,}))")
-ALLOWED_EMAIL_DOMAINS = {
+ALLOWED_EMAIL_DOMAINS: Set[str] = {
     "example.com",
     "example.org",
     "example.net",
     "users.noreply.github.com",
 }
+# Personal free-email provider domains blocked by 4.8; public institutional
+# addresses (.gov.cn, .edu.cn, enterprise official domains) are allowed, while
+# custom private corporate emails remain guarded by section 4.7 external blocklist.
+PERSONAL_EMAIL_DOMAINS: Set[str] = {
+    # Google
+    "gmail.com",
+    "googlemail.com",
+    # Tencent
+    "qq.com",
+    "vip.qq.com",
+    "foxmail.com",
+    # NetEase
+    "163.com",
+    "126.com",
+    "yeah.net",
+    "188.com",
+    "netease.com",
+    "vip.163.com",
+    "vip.126.com",
+    # Domestic portal & telecom personal mail
+    "sina.com",
+    "sina.cn",
+    "vip.sina.com",
+    "sohu.com",
+    "vip.sohu.com",
+    "139.com",
+    "189.cn",
+    "wo.cn",
+    "21cn.com",
+    "aliyun.com",
+    # Microsoft
+    "outlook.com",
+    "hotmail.com",
+    "live.com",
+    "live.cn",
+    "msn.com",
+    # Apple
+    "icloud.com",
+    "me.com",
+    "mac.com",
+    # Yahoo
+    "yahoo.com",
+    "yahoo.co.jp",
+    "yahoo.com.cn",
+    "yahoo.com.tw",
+    "yahoo.com.hk",
+    "ymail.com",
+    "rocketmail.com",
+    # Privacy & global webmail providers
+    "proton.me",
+    "protonmail.com",
+    "protonmail.ch",
+    "pm.me",
+    "tutanota.com",
+    "tuta.io",
+    "tuta.com",
+    "aol.com",
+    "gmx.com",
+    "gmx.net",
+    "gmx.de",
+    "mail.com",
+    "yandex.com",
+    "yandex.ru",
+    "mail.ru",
+    "inbox.ru",
+    "bk.ru",
+    "list.ru",
+    "zoho.com",
+    "zohomail.com",
+    "fastmail.com",
+    "fastmail.fm",
+    "hey.com",
+    "naver.com",
+    "daum.net",
+    "hanmail.net",
+}
+PERSONAL_EMAIL_REGIONAL_RE = re.compile(
+    r"^(?:yahoo|hotmail|outlook|live)\.(?:[a-z]{2}|(?:co|com)\.[a-z]{2})$"
+)
+
+
+def is_personal_email_domain(domain: str) -> bool:
+    """Return True if domain belongs to a known personal free-email provider."""
+    normalized = domain.strip().lower().rstrip(".")
+    if not normalized or normalized in ALLOWED_EMAIL_DOMAINS:
+        return False
+    return normalized in PERSONAL_EMAIL_DOMAINS or bool(PERSONAL_EMAIL_REGIONAL_RE.match(normalized))
 
 SECRET_PATTERNS: List[Tuple[str, re.Pattern[str]]] = [
     ("openai_or_sk_key", re.compile(r"\bsk-[A-Za-z0-9\-_]{20,}\b")),
@@ -1631,12 +1718,14 @@ def check_privacy_and_leaks(
                     )
                     break
 
-            # 4.8 Personal email check
+            # 4.8 Personal email check (block personal webmail providers; allow public institutional
+            # emails such as .gov.cn / .edu.cn / official enterprise addresses; custom private
+            # corporate emails remain covered by section 4.7 external privacy blocklist)
             for email_match in EMAIL_RE.finditer(line):
                 domain = email_match.group(2).lower()
-                if domain not in ALLOWED_EMAIL_DOMAINS:
+                if is_personal_email_domain(domain):
                     failures.append(
-                        f"[privacy] {rel}:{line_no}: detected non-example email address (domain={domain})"
+                        f"[privacy] {rel}:{line_no}: detected personal email address (domain={domain})"
                     )
 
             # 4.9 API Key / Token / Private key check
