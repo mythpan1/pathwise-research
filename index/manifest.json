@@ -1220,7 +1220,7 @@
       "id": "l2-2-1-1-wafer-pie-packaging-opto-rf-hw",
       "slot_id": "L2-CAR-02.01",
       "parent_slot_id": "L2-CAR-02",
-      "title": "2.1.1 晶圆PIE先进封装光电与080701及080703射频硬件岗（`L2-CAR-02.01` · 提纲占位卡）",
+      "title": "2.1.1 晶圆PIE先进封装光电与080701及080703射频硬件岗（`L2-CAR-02.01`）",
       "path": "research/l2-careers/2.1-硬嵌硬-核心制造重器与六张网工程岗/2.1.1-晶圆PIE先进封装光电与080701及080703射频硬件岗.md",
       "layer": "L2",
       "batch": "Batch 2",
@@ -1253,7 +1253,7 @@
         "l1-1-3-2-layer1-hard-manufacturing-core"
       ],
       "stale_action": "当央国企与筑峰强链校招公示、资本转本科正式编实证、行业景气或本硕准入门槛变动时复核，并联动下游培养与志愿卡片重审。",
-      "status": "draft"
+      "status": "active"
     },
     {
       "id": "l2-2-1-2-machine-tool-instrument-robotics-hw",
